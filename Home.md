@@ -1,1 +1,1 @@
-Video iframe examples
+[Video iframe examples](https://github.com/Rictusempra/uMatrix-Rules/wiki/Video-Iframe-Examples)
