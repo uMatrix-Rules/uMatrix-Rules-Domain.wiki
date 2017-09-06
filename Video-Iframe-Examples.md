@@ -1,4 +1,4 @@
-As They are too many examples on this, so I will only give HTML5 examples here (replace `example.com` yourself):
+As They are too many examples on this, so I will only give HTML5 examples here:
 
 #### YouTube
 
