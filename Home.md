@@ -5,6 +5,6 @@ Please note that you need to replace `example.com` yourself. It is strongly unre
 [Google Maps](https://github.com/Rictusempra/uMatrix-Rules/wiki/Google-Maps)  
 [Video iframe examples](https://github.com/Rictusempra/uMatrix-Rules/wiki/Video-Iframe-Examples)
 
-===
+---
 
 See TOC at the right for more FAQs
