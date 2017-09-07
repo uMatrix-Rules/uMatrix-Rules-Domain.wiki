@@ -9,4 +9,5 @@ Also I list some three-party rule sets that can occur in many occasions. I did n
 Please note that you need to replace `example.com` yourself. It is strongly unrecommended to use the star sign `*` to match all cases.
 
 [Google Maps](https://github.com/Rictusempra/uMatrix-Rules/wiki/Google-Maps)  
+[reCAPTCHA](https://github.com/Rictusempra/uMatrix-Rules/wiki/reCAPTCHA)  
 [Video iframe examples](https://github.com/Rictusempra/uMatrix-Rules/wiki/Video-Iframe-Examples)
