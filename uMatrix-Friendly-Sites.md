@@ -11,6 +11,7 @@ Here is a list about sites that do **not** require any extra rules to function p
 - [EFF](https://www.eff.org)
 - [Facebook](https://www.facebook.com)
 - [GitHub](https://github.com)
+- [IFTTT](https://ifttt.com)
 - [MyGalgame](https://www.mygalgame.com/)
 - [reddit](https://www.reddit.com/)
 - [wikiHow](http://www.wikihow.com/Main-Page)
