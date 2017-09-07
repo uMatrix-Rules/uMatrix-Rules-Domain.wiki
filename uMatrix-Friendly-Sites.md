@@ -9,5 +9,6 @@ Here is a list about sites that do **not** require any extra rules to function p
 - [GitHub](https://github.com)
 - [MyGalgame](https://www.mygalgame.com/)
 - [reddit](https://www.reddit.com/)
+- [wikiHow](http://www.wikihow.com/Main-Page)
 - [Wikipedia](https://wikipedia.org)
 - [Zhihu](https://www.zhihu.com/)
