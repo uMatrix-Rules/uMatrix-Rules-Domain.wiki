@@ -15,6 +15,7 @@ Here is a list about sites that do **not** require any extra rules to function p
 - [moegirl.org](https://zh.moegirl.org)
 - [MyGalgame](https://www.mygalgame.com/)
 - [reddit](https://www.reddit.com/)
+- [w3cschool](https://www.w3schools.com)
 - [wikiHow](http://www.wikihow.com/Main-Page)
 - [Wikipedia](https://wikipedia.org)
 - [Zhihu](https://www.zhihu.com/)
