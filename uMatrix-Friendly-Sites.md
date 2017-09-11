@@ -1,4 +1,4 @@
-Here is a list about sites that do **not** require any extra rules to function properly with uMatrix in White-list Mode **if you are not to login**:
+Here is a list about sites that do **not** require any extra rules to function properly **very mostly** with uMatrix in White-list Mode **if you are not to login**:
 
 - [ACG.RIP](https://acg.rip/)
 - Apple
