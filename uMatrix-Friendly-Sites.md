@@ -12,6 +12,7 @@ Here is a list about sites that do **not** require any extra rules to function p
 - [Facebook](https://www.facebook.com)
 - [GitHub](https://github.com)
 - [IFTTT](https://ifttt.com)
+- [Medium](https://medium.com)
 - [moegirl.org](https://zh.moegirl.org)
 - [MyGalgame](https://www.mygalgame.com/)
 - [reddit](https://www.reddit.com/)
