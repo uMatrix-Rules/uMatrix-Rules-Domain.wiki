@@ -5,7 +5,7 @@ Here is a list about sites that do **not** require any extra rules to function p
     - [Home](http://www.apple.com/)
     - [Developer](https://developer.apple.com/)
     - [Support](https://support.apple.com/)
-- [BabekZilla](https://www.babelzilla.org)
+- [BabelZilla](https://www.babelzilla.org)
 - [bangumi.tv](http://bangumi.tv)
 - [dmhy](https://share.dmhy.org/)
 - [EFF](https://www.eff.org)
