@@ -7,6 +7,7 @@ Here is a list about sites that do **not** require any extra rules to function p
     - [Support](https://support.apple.com/)
 - [BabelZilla](https://www.babelzilla.org)
 - [bangumi.tv](http://bangumi.tv)
+- [DailyMail](http://www.dailymail.co.uk/home/index.html)
 - [dmhy](https://share.dmhy.org/)
 - [EFF](https://www.eff.org)
 - [Facebook](https://www.facebook.com)
